@@ -1,0 +1,6 @@
+{
+  "name": "Khichi.Ai",
+  "description": "Build, train, and deploy custom AI chatbots with instant widget embeds and deployment API keys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
